@@ -1,0 +1,4 @@
+project_id = "bipwuljtyitrzeztudxz"
+
+[functions.hostelhub-api]
+verify_jwt = false
